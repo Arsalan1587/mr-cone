@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mr Cone Food Center</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+<link rel="shortcut icon" href="images/nav-img.png" type="image/x-icon">
+</head>
+<body>
+
+  <!-- <div id="loader" class="loader d-flex justify-content-center align-items-center">
+    <div class="spinner-border text-danger" role="status"></div>
+  </div> -->
+
+  <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top shadow-sm "style="{
+    height=200px
+  }">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="images/nav-img.png" alt="Mr Cone Logo" class="logo-img me-2" />
+        <span class="fw-bold">Mr Cone Food Center</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#">Home / ہوم</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About / تعارف</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact / رابطہ</a></li>
+          <li class="nav-item"><a class="nav-link" href="cart.html">Cart / کارٹ 🛒 (<span id="cartCount">0</span>)</a></li>
+                       <li class="nav-item"><a class="nav-link" href="login.html">Log in</a></li>
+        <li class="nav-item"><a class="nav-link" href="signup.html">Sign up</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Carousel -->
+<div id="heroCarousel" class="carousel slide mt-5" data-bs-ride="carousel" data-bs-interval="3000">
+  <div class="carousel-inner">
+
+    <div class="carousel-item active">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMQxNwJ1O2aAejSkoo2ZaVLTfmRWhWE8WqCQ&s" class="d-block w-100 carousel-img" alt="Delicious Pizza">
+      <div class="carousel-caption d-none d-md-block">
+        <h2 class="fw-bold text-light">Hot & Fresh Pizzas </h2>
+        <p>Enjoy the best taste at Mr Cone Food Center</p>
+        <a href="#menu" class="btn btn-danger">Order Now</a>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_st1N0j-smgZ4HD1J494IspMVLKTNz-cgbg&s" class="d-block w-100 carousel-img" alt="Juicy Burgers">
+      <div class="carousel-caption d-none d-md-block">
+        <h2 class="fw-bold text-light">Juicy Burgers & Fries </h2>
+        <p>Made with love & premium ingredients</p>
+        <a href="#menu" class="btn btn-danger">Explore Menu</a>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDwdr7N_XmdGpUFBVBIk8tZOl9HWuh91cYQw&s" class="d-block w-100 carousel-img" alt="Ice Cream">
+      <div class="carousel-caption d-none d-md-block">
+        <h2 class="fw-bold text-light">Desserts & Ice Cream </h2>
+        <p>Cool your mood with our sweet creations</p>
+        <a href="#menu" class="btn btn-danger">See Desserts</a>
+      </div>
+    </div>
+
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+
+  <!-- Search -->
+  <div class="container my-4 text-center">
+    <input type="text" id="searchInput" class="form-control w-75 mx-auto shadow-sm" placeholder=" Search your favorite dish..." onkeyup="filterDishes()">
+  </div>
+
+  <!-- Menu Section -->
+  <section class="container py-5" id="menu">
+    <h2 class="text-center mb-4"> Our Special Menu / ہمارا خاص مینو</h2>
+    <div class="row g-4" id="dishContainer">
+      <!-- Dishes will be inserted by script.js -->
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3 ">
+    <p>© 2025 Mr Cone Food Center | Developed by Arsalan Dev</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

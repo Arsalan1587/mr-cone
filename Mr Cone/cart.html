@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Cart | Mr Cone Food Center</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+<link rel="shortcut icon" href="images/nav-img.png" type="image/x-icon">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="images/nav-img.png" class="logo-img me-2" alt="Mr Cone Logo" />
+        <span class="fw-bold">Mr Cone Food Center</span>
+      </a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home / ہوم</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About / تعارف</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact / رابطہ</a></li>
+          <li class="nav-item"><a class="nav-link active" href="cart.html">Cart / کارٹ  (<span id="cartCount">0</span>)</a></li>
+                        <li class="nav-item"><a class="nav-link" href="login.html">Log in</a></li>
+        <li class="nav-item"><a class="nav-link" href="signup.html">Sign up</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Cart Section -->
+  <section class="container py-5 mt-5">
+    <h2 class="text-center mb-4"> Your Cart / آپ کی کارٹ</h2>
+
+    <div class="table-responsive shadow-sm">
+      <table class="table table-bordered align-middle text-center" id="cartTable">
+        <thead class="">
+          <tr>
+            <th>Item / آئٹم</th>
+            <th>Price / قیمت</th>
+            <th>Quantity / مقدار</th>
+            <th>Total / کل</th>
+            <th>Action / عمل</th>
+          </tr>
+        </thead>
+        <tbody id="cartItems">
+          <!-- JS will load items here -->
+        </tbody>
+      </table>
+    </div>
+
+    <div class="text-end mt-3">
+      <h4 id="cartTotal" class="fw-bold">Total: Rs 0</h4>
+      <a onclick="timer()" href="whatsapp://call?phone=923152344400"><button class="btn btn-success mt-2 px-4">Proceed to Checkout / آگے بڑھیں</button></a>
+      <a href="index.html" class="btn btn-danger mt-2 px-4">← Back to Menu / واپس جائیں</a>
+    </div>
+  </section>
+<br><br><br><br><br><br><br>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3 footer-2">
+    <p>© 2025 Mr Cone Food Center | Developed by Arsalan Dev</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
